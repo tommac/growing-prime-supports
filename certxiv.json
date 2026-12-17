@@ -1,0 +1,8 @@
+{
+  "checks": [
+    {
+      "run": "check_growing.py",
+      "timeout_seconds": 60
+    }
+  ]
+}
